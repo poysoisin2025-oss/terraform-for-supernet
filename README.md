@@ -12,6 +12,7 @@ locals {
 }
 module "vpc" {
   source = "./aws"
+
   vpc_name               = "name"
   ssl_certificate_arn    = "<arn>"
   deploy_ec2_instance_db = false
